@@ -1,0 +1,15 @@
+<resources>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="screen_padding_lg">24dp</dimen>
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="card_radius_lg">28dp</dimen>
+    <dimen name="card_radius_sm">14dp</dimen>
+    <dimen name="card_elevation">3dp</dimen>
+    <dimen name="fuel_card_height">100dp</dimen>
+    <dimen name="section_spacing">28dp</dimen>
+    <dimen name="touch_target_min">48dp</dimen>
+    <dimen name="bottom_nav_height">72dp</dimen>
+    <dimen name="icon_program_size">44dp</dimen>
+    <dimen name="hero_icon_size">56dp</dimen>
+</resources>

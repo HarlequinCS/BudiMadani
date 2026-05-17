@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.BudiMadani" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/emerald_light</item>
+        <item name="colorOnPrimary">@color/slate_900</item>
+        <item name="colorSecondary">@color/emerald</item>
+        <item name="colorSurface">@color/surface_white</item>
+        <item name="colorOnSurface">@color/slate_900</item>
+        <item name="android:colorBackground">@color/soft_white</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:navigationBarColor">@color/surface_white</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+        <item name="materialButtonStyle">@style/Widget.BudiMadani.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.BudiMadani.BottomNav</item>
+    </style>
+
+    <style name="Theme.BudiMadani" parent="Base.Theme.BudiMadani" />
+</resources>

@@ -1,0 +1,41 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local configuration
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+!.idea/codeStyles/
+!.idea/runConfigurations.xml
+
+# VS Code / Cursor
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Native / NDK
+.externalNativeBuild/
+.cxx/
+
+# Captures and profiling
+/captures
+*.hprof
+
+# Bundled JDK (do not commit)
+oracleJdk-*/
+
+# Signing (never commit keystores or secrets)
+*.jks
+*.keystore
+signing.properties
